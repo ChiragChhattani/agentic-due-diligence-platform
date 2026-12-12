@@ -44,7 +44,7 @@ COPY knowledge_base ./knowledge_base
 RUN pip install --upgrade pip \
  && pip install --index-url https://download.pytorch.org/whl/cpu torch \
  && pip install -e ".[web]" \
- && pip install "xhtml2pdf>=0.2.17" "pydantic-settings>=2.0.0"
+ && pip install "xhtml2pdf>=0.2.17" "pydantic-settings>=2.0.0" "mcp>=1.0.0,<2.0.0"
 
 # Bring in the pre-built static frontend from stage 1.
 COPY --from=frontend /app/frontend/out ./frontend/out

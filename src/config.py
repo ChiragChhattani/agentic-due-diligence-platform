@@ -21,8 +21,8 @@ class Settings(BaseSettings):
     # cost trap: any environment missing the .env override silently ran ~5×
     # more expensive.
     google_api_key: str
-    gemini_fast_model: str = "gemini-2.5-flash-lite"
-    gemini_smart_model: str = "gemini-2.5-flash-lite"
+    gemini_fast_model: str = "gemini-3.5-flash-lite"
+    gemini_smart_model: str = "gemini-3.5-flash-lite"
 
     # ── External APIs ─────────────────────────────────────────────────────────
     tavily_api_key: str
